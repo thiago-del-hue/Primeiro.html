@@ -1,0 +1,8 @@
+function mudarMensagem(){ 
+  const ti=document.getElementById("título");
+  ti.innerHTML= 'Venha explorar!';
+const mg=document.getElementById("mensagem")
+mg.innerHTML='Surpresa!';
+const button=document.getElementById("button");
+button.innerHTML= 'Supimpa!>-<';
+}
